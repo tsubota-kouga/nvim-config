@@ -19,17 +19,11 @@ return {
     opts = {
       library = {
         { path = "${3rd}/luv/library", words = { "vim%.uv" } },
+        { path = "lazy.nvim" },
       },
     },
   },
   {
     "neovim/nvim-lspconfig",
-  },
-  {
-    "ray-x/lsp_signature.nvim",
-    event = "InsertEnter",
-    opts = {
-      hint_prefix = "",
-    },
   },
 }

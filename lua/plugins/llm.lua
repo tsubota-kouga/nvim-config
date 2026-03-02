@@ -1,17 +1,12 @@
 return {
-  "greggh/claude-code.nvim",
+  "coder/claudecode.nvim",
   dependencies = {
-    "nvim-lua/plenary.nvim",
+    "folke/snacks.nvim",
   },
-  config = function()
-    require("claude-code").setup({
-      window = {
-        split_ratio = 0.3,
-        position = "vertical botright",
-      },
-      git = {
-        use_git_root = true,
-      },
-    })
-  end,
+  opts = {
+    terminal = {
+      split_side = "right",
+      split_width_percentage = 0.3,
+    },
+  },
 }
